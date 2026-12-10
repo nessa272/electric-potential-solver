@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated output
+/results/
+
+# Local project notes
+/AGENTS.md
+/PROJECT.md
